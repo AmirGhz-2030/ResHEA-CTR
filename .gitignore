@@ -1,0 +1,25 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Raw datasets & pretrained weights
+data/
+models/
+
+# Heavy intermediate caches, predictions & checkpoints (keep lightweight artifacts/splits/*.json)
+artifacts/cache/
+artifacts/checkpoints/
+artifacts/predictions/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npz
+*.npy
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/

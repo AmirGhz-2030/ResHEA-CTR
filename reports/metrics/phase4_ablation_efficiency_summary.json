@@ -1,0 +1,459 @@
+{
+  "phase": "Phase 4 \u2014 Ablations, Adversarial Causality, Encoder Scaling & Honest Latency Audit",
+  "seeds": [
+    1234,
+    2024,
+    42
+  ],
+  "knowledge_mode_ablation": [
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DIN",
+      "mode": "both",
+      "auc_mean": 0.779621,
+      "auc_std": 0.003139,
+      "logloss_mean": 0.521838
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DIN",
+      "mode": "fact",
+      "auc_mean": 0.778157,
+      "auc_std": 0.005176,
+      "logloss_mean": 0.524083
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DIN",
+      "mode": "none",
+      "auc_mean": 0.773044,
+      "auc_std": 0.003343,
+      "logloss_mean": 0.531136
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DIN",
+      "mode": "reas",
+      "auc_mean": 0.773283,
+      "auc_std": 0.006111,
+      "logloss_mean": 0.529301
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "mode": "both",
+      "auc_mean": 0.778911,
+      "auc_std": 0.000839,
+      "logloss_mean": 0.522864
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "mode": "fact",
+      "auc_mean": 0.773925,
+      "auc_std": 0.001354,
+      "logloss_mean": 0.52731
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "mode": "none",
+      "auc_mean": 0.771142,
+      "auc_std": 0.002556,
+      "logloss_mean": 0.530231
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "mode": "reas",
+      "auc_mean": 0.769738,
+      "auc_std": 0.002305,
+      "logloss_mean": 0.532182
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DIN",
+      "mode": "both",
+      "auc_mean": 0.798777,
+      "auc_std": 0.001377,
+      "logloss_mean": 0.541045
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DIN",
+      "mode": "fact",
+      "auc_mean": 0.792083,
+      "auc_std": 0.000614,
+      "logloss_mean": 0.546467
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DIN",
+      "mode": "none",
+      "auc_mean": 0.79145,
+      "auc_std": 0.001828,
+      "logloss_mean": 0.547998
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DIN",
+      "mode": "reas",
+      "auc_mean": 0.794773,
+      "auc_std": 0.000648,
+      "logloss_mean": 0.544996
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "mode": "both",
+      "auc_mean": 0.795561,
+      "auc_std": 0.001034,
+      "logloss_mean": 0.54363
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "mode": "fact",
+      "auc_mean": 0.789983,
+      "auc_std": 0.000306,
+      "logloss_mean": 0.548414
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "mode": "none",
+      "auc_mean": 0.789505,
+      "auc_std": 0.000574,
+      "logloss_mean": 0.549799
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "mode": "reas",
+      "auc_mean": 0.793053,
+      "auc_std": 0.000607,
+      "logloss_mean": 0.545269
+    }
+  ],
+  "adversarial_causality": [
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "condition": "noise",
+      "auc_mean": 0.770849,
+      "auc_std": 0.003333,
+      "logloss_mean": 0.529871
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "condition": "real",
+      "auc_mean": 0.778911,
+      "auc_std": 0.000839,
+      "logloss_mean": 0.522864
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "condition": "shuffled",
+      "auc_mean": 0.77109,
+      "auc_std": 0.001958,
+      "logloss_mean": 0.530477
+    },
+    {
+      "dataset": "amazon_vg",
+      "backbone": "DeepFM",
+      "condition": "zero",
+      "auc_mean": 0.77131,
+      "auc_std": 0.001718,
+      "logloss_mean": 0.530054
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "condition": "noise",
+      "auc_mean": 0.776945,
+      "auc_std": 0.000607,
+      "logloss_mean": 0.562483
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "condition": "real",
+      "auc_mean": 0.795561,
+      "auc_std": 0.001034,
+      "logloss_mean": 0.54363
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "condition": "shuffled",
+      "auc_mean": 0.78798,
+      "auc_std": 0.000312,
+      "logloss_mean": 0.551958
+    },
+    {
+      "dataset": "ml1m",
+      "backbone": "DeepFM",
+      "condition": "zero",
+      "auc_mean": 0.789808,
+      "auc_std": 0.000204,
+      "logloss_mean": 0.548997
+    }
+  ],
+  "encoder_scaling": [
+    {
+      "dataset": "amazon_vg",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DCNv2",
+      "method": "GNResHEA",
+      "auc_mean": 0.781566,
+      "auc_std": 0.000434,
+      "logloss_mean": 0.520821
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DCNv2",
+      "method": "KAR",
+      "auc_mean": 0.778106,
+      "auc_std": 0.000699,
+      "logloss_mean": 0.524222
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DeepFM",
+      "method": "GNResHEA",
+      "auc_mean": 0.7775,
+      "auc_std": 0.000753,
+      "logloss_mean": 0.524721
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DeepFM",
+      "method": "KAR",
+      "auc_mean": 0.776153,
+      "auc_std": 0.000293,
+      "logloss_mean": 0.526982
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DCNv2",
+      "method": "GNResHEA",
+      "auc_mean": 0.783886,
+      "auc_std": 9.9e-05,
+      "logloss_mean": 0.519669
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DCNv2",
+      "method": "KAR",
+      "auc_mean": 0.780245,
+      "auc_std": 0.001913,
+      "logloss_mean": 0.522657
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DeepFM",
+      "method": "GNResHEA",
+      "auc_mean": 0.778911,
+      "auc_std": 0.000839,
+      "logloss_mean": 0.522864
+    },
+    {
+      "dataset": "amazon_vg",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DeepFM",
+      "method": "KAR",
+      "auc_mean": 0.778034,
+      "auc_std": 0.00386,
+      "logloss_mean": 0.523157
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DCNv2",
+      "method": "GNResHEA",
+      "auc_mean": 0.794685,
+      "auc_std": 0.000244,
+      "logloss_mean": 0.546222
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DCNv2",
+      "method": "KAR",
+      "auc_mean": 0.792528,
+      "auc_std": 0.000671,
+      "logloss_mean": 0.546607
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DeepFM",
+      "method": "GNResHEA",
+      "auc_mean": 0.793229,
+      "auc_std": 0.000508,
+      "logloss_mean": 0.547033
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "minilm",
+      "sem_dim": 384,
+      "backbone": "DeepFM",
+      "method": "KAR",
+      "auc_mean": 0.791964,
+      "auc_std": 0.000529,
+      "logloss_mean": 0.547137
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DCNv2",
+      "method": "GNResHEA",
+      "auc_mean": 0.797033,
+      "auc_std": 0.000611,
+      "logloss_mean": 0.542681
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DCNv2",
+      "method": "KAR",
+      "auc_mean": 0.794784,
+      "auc_std": 0.000719,
+      "logloss_mean": 0.544237
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DeepFM",
+      "method": "GNResHEA",
+      "auc_mean": 0.795561,
+      "auc_std": 0.001034,
+      "logloss_mean": 0.54363
+    },
+    {
+      "dataset": "ml1m",
+      "encoder": "modernbert",
+      "sem_dim": 1024,
+      "backbone": "DeepFM",
+      "method": "KAR",
+      "auc_mean": 0.792987,
+      "auc_std": 0.000669,
+      "logloss_mean": 0.546492
+    }
+  ],
+  "latency_audit": {
+    "gpu": "NVIDIA GeForce RTX 3070 Laptop GPU",
+    "batch_size": 512,
+    "dataset": "ml1m",
+    "backbone": "DeepFM",
+    "gnreshea_detach_max_abs_diff": 2.384185791015625e-07,
+    "rows": [
+      {
+        "method": "Base CTR",
+        "cache_complexity": "O(1)",
+        "cache_mb": 0.0,
+        "online_params": 171511,
+        "median_ms_per_batch": 0.6918,
+        "iqr_ms": 0.0824,
+        "us_per_sample": 1.351,
+        "throughput_samples_s": 740044.8,
+        "est_full_test_sec": 0.1146,
+        "ratio_vs_base": 1.0
+      },
+      {
+        "method": "LLaCTR (FRE+FIE)",
+        "cache_complexity": "O(|F|)",
+        "cache_mb": 0.02,
+        "online_params": 171621,
+        "median_ms_per_batch": 1.0625,
+        "iqr_ms": 0.113,
+        "us_per_sample": 2.075,
+        "throughput_samples_s": 481882.4,
+        "est_full_test_sec": 0.176,
+        "ratio_vs_base": 1.54
+      },
+      {
+        "method": "FLIP (Online Sem)",
+        "cache_complexity": "O(|U|x|I|)",
+        "cache_mb": 39.93,
+        "online_params": 729849,
+        "median_ms_per_batch": 1.0074,
+        "iqr_ms": 0.1099,
+        "us_per_sample": 1.968,
+        "throughput_samples_s": 508213.8,
+        "est_full_test_sec": 0.1669,
+        "ratio_vs_base": 1.46
+      },
+      {
+        "method": "KAR (w/ apt)",
+        "cache_complexity": "O(|U|+|I|)",
+        "cache_mb": 39.93,
+        "online_params": 1822661,
+        "median_ms_per_batch": 2.4359,
+        "iqr_ms": 0.2853,
+        "us_per_sample": 4.758,
+        "throughput_samples_s": 210193.6,
+        "est_full_test_sec": 0.4035,
+        "ratio_vs_base": 3.52
+      },
+      {
+        "method": "KAR (w/o apt)",
+        "cache_complexity": "O(|U|+|I|)",
+        "cache_mb": 1.25,
+        "online_params": 184375,
+        "median_ms_per_batch": 0.813,
+        "iqr_ms": 0.0949,
+        "us_per_sample": 1.588,
+        "throughput_samples_s": 629766.3,
+        "est_full_test_sec": 0.1347,
+        "ratio_vs_base": 1.18
+      },
+      {
+        "method": "GNResHEA (w/ apt)",
+        "cache_complexity": "O(|U|+|I|)",
+        "cache_mb": 39.93,
+        "online_params": 1954053,
+        "median_ms_per_batch": 2.8031,
+        "iqr_ms": 0.323,
+        "us_per_sample": 5.475,
+        "throughput_samples_s": 182658.2,
+        "est_full_test_sec": 0.4644,
+        "ratio_vs_base": 4.05
+      },
+      {
+        "method": "GNResHEA (w/o apt)",
+        "cache_complexity": "O(|U|+|I|)",
+        "cache_mb": 1.25,
+        "online_params": 184375,
+        "median_ms_per_batch": 0.8193,
+        "iqr_ms": 0.1167,
+        "us_per_sample": 1.6,
+        "throughput_samples_s": 624885.6,
+        "est_full_test_sec": 0.1357,
+        "ratio_vs_base": 1.18
+      }
+    ]
+  }
+}

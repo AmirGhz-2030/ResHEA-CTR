@@ -1,0 +1,173 @@
+{
+  "phase": "Phase 1 \u2014 Locked Cold-User Splits & Semantic Embeddings",
+  "datasets": {
+    "ml1m": {
+      "num_users": 6040,
+      "num_items": 3706,
+      "num_attrs": 18,
+      "max_hist_len": 10,
+      "split_users": {
+        "train": 4832,
+        "val": 604,
+        "test": 604
+      },
+      "split_samples": {
+        "train": 676059,
+        "val": 74311,
+        "test": 84819,
+        "total": 835189
+      },
+      "split_pos_rate": {
+        "train": 0.5638,
+        "val": 0.5692,
+        "test": 0.5386
+      },
+      "zero_user_overlap": true,
+      "zero_leakage_verified": true
+    },
+    "amazon_vg": {
+      "num_users": 8704,
+      "num_items": 4900,
+      "num_attrs": 20,
+      "max_hist_len": 10,
+      "split_users": {
+        "train": 6963,
+        "val": 870,
+        "test": 871
+      },
+      "split_samples": {
+        "train": 29431,
+        "val": 3558,
+        "test": 3918,
+        "total": 36907
+      },
+      "split_pos_rate": {
+        "train": 0.683,
+        "val": 0.6959,
+        "test": 0.6702
+      },
+      "zero_user_overlap": true,
+      "zero_leakage_verified": true
+    }
+  },
+  "caches": {
+    "ml1m/modernbert_official_user.pt": {
+      "shape": [
+        6041,
+        1024
+      ],
+      "size_mb": 24.75
+    },
+    "ml1m/modernbert_official_item.pt": {
+      "shape": [
+        3707,
+        1024
+      ],
+      "size_mb": 15.19
+    },
+    "ml1m/modernbert_gemma_user.pt": {
+      "shape": [
+        6041,
+        1024
+      ],
+      "size_mb": 24.75
+    },
+    "ml1m/modernbert_gemma_item.pt": {
+      "shape": [
+        3707,
+        1024
+      ],
+      "size_mb": 15.19
+    },
+    "ml1m/modernbert_llactr_fields.pt": {
+      "shape": [
+        5,
+        1024
+      ],
+      "size_mb": 0.02
+    },
+    "ml1m/minilm_official_user.pt": {
+      "shape": [
+        6041,
+        384
+      ],
+      "size_mb": 9.28
+    },
+    "ml1m/minilm_official_item.pt": {
+      "shape": [
+        3707,
+        384
+      ],
+      "size_mb": 5.7
+    },
+    "ml1m/minilm_gemma_user.pt": {
+      "shape": [
+        6041,
+        384
+      ],
+      "size_mb": 9.28
+    },
+    "ml1m/minilm_gemma_item.pt": {
+      "shape": [
+        3707,
+        384
+      ],
+      "size_mb": 5.7
+    },
+    "amazon_vg/modernbert_gemma_user.pt": {
+      "shape": [
+        8705,
+        1024
+      ],
+      "size_mb": 35.66
+    },
+    "amazon_vg/modernbert_gemma_item.pt": {
+      "shape": [
+        4901,
+        1024
+      ],
+      "size_mb": 20.08
+    },
+    "amazon_vg/modernbert_llactr_fields.pt": {
+      "shape": [
+        5,
+        1024
+      ],
+      "size_mb": 0.02
+    },
+    "amazon_vg/minilm_gemma_user.pt": {
+      "shape": [
+        8705,
+        384
+      ],
+      "size_mb": 13.37
+    },
+    "amazon_vg/minilm_gemma_item.pt": {
+      "shape": [
+        4901,
+        384
+      ],
+      "size_mb": 7.53
+    }
+  },
+  "knowledge_stores": {
+    "ml1m_official": {
+      "users": 6040,
+      "items": 3883,
+      "avg_user_words": 219.0,
+      "avg_item_words": 225.4
+    },
+    "ml1m_gemma": {
+      "users": 6040,
+      "items": 3706,
+      "avg_user_words": 118.3,
+      "avg_item_words": 78.9
+    },
+    "amz_gemma": {
+      "users": 8704,
+      "items": 4900,
+      "avg_user_words": 99.7,
+      "avg_item_words": 82.9
+    }
+  }
+}

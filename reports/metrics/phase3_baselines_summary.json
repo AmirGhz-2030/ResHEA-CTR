@@ -1,0 +1,212 @@
+{
+  "phase": "Phase 3 \u2014 External Competing Baselines (LLaCTR WWW'26 & FLIP RecSys'24)",
+  "seeds": [
+    1234,
+    2024,
+    42,
+    7,
+    99
+  ],
+  "total_runs": 100,
+  "llactr_hparams": {
+    "lambda_kl": 0.05,
+    "lambda_fm": 0.5
+  },
+  "flip_hparams": {
+    "pretrain_epochs": 3,
+    "tau": 0.07,
+    "proj_dim": 128
+  },
+  "results": {
+    "amazon_vg__fields__LLaCTR": {
+      "DeepFM": {
+        "auc_mean": 0.772224,
+        "auc_std": 0.00185,
+        "gauc_mean": 0.448361,
+        "gauc_std": 0.050172,
+        "logloss_mean": 0.52887,
+        "logloss_std": 0.001261,
+        "avg_best_epoch": 1.4
+      },
+      "DCNv2": {
+        "auc_mean": 0.773548,
+        "auc_std": 0.001527,
+        "gauc_mean": 0.368387,
+        "gauc_std": 0.01402,
+        "logloss_mean": 0.528087,
+        "logloss_std": 0.00177,
+        "avg_best_epoch": 1.0
+      },
+      "AutoInt": {
+        "auc_mean": 0.776154,
+        "auc_std": 0.001974,
+        "gauc_mean": 0.408982,
+        "gauc_std": 0.02781,
+        "logloss_mean": 0.525262,
+        "logloss_std": 0.002144,
+        "avg_best_epoch": 2.0
+      },
+      "DIN": {
+        "auc_mean": 0.774863,
+        "auc_std": 0.001562,
+        "gauc_mean": 0.45656,
+        "gauc_std": 0.077329,
+        "logloss_mean": 0.529467,
+        "logloss_std": 0.004297,
+        "avg_best_epoch": 1.8
+      }
+    },
+    "amazon_vg__gemma__FLIP": {
+      "DeepFM": {
+        "auc_mean": 0.782344,
+        "auc_std": 0.001975,
+        "gauc_mean": 0.534666,
+        "gauc_std": 0.007994,
+        "logloss_mean": 0.523027,
+        "logloss_std": 0.002863,
+        "avg_best_epoch": 2.0
+      },
+      "DCNv2": {
+        "auc_mean": 0.781034,
+        "auc_std": 0.000494,
+        "gauc_mean": 0.546305,
+        "gauc_std": 0.008221,
+        "logloss_mean": 0.523371,
+        "logloss_std": 0.001422,
+        "avg_best_epoch": 2.0
+      },
+      "AutoInt": {
+        "auc_mean": 0.777365,
+        "auc_std": 0.00142,
+        "gauc_mean": 0.504075,
+        "gauc_std": 0.008999,
+        "logloss_mean": 0.526265,
+        "logloss_std": 0.001211,
+        "avg_best_epoch": 2.0
+      },
+      "DIN": {
+        "auc_mean": 0.785409,
+        "auc_std": 0.002052,
+        "gauc_mean": 0.511393,
+        "gauc_std": 0.019469,
+        "logloss_mean": 0.518914,
+        "logloss_std": 0.002172,
+        "avg_best_epoch": 2.0
+      }
+    },
+    "ml1m__fields__LLaCTR": {
+      "DeepFM": {
+        "auc_mean": 0.789577,
+        "auc_std": 0.000363,
+        "gauc_mean": 0.728999,
+        "gauc_std": 0.00095,
+        "logloss_mean": 0.549525,
+        "logloss_std": 0.000565,
+        "avg_best_epoch": 4.8
+      },
+      "DCNv2": {
+        "auc_mean": 0.790116,
+        "auc_std": 0.000281,
+        "gauc_mean": 0.729961,
+        "gauc_std": 0.000814,
+        "logloss_mean": 0.549473,
+        "logloss_std": 0.000978,
+        "avg_best_epoch": 5.6
+      },
+      "AutoInt": {
+        "auc_mean": 0.789961,
+        "auc_std": 0.00041,
+        "gauc_mean": 0.729,
+        "gauc_std": 0.00068,
+        "logloss_mean": 0.548693,
+        "logloss_std": 0.000707,
+        "avg_best_epoch": 7.2
+      },
+      "DIN": {
+        "auc_mean": 0.790912,
+        "auc_std": 0.001339,
+        "gauc_mean": 0.729944,
+        "gauc_std": 0.00192,
+        "logloss_mean": 0.547281,
+        "logloss_std": 0.001152,
+        "avg_best_epoch": 4.8
+      }
+    },
+    "ml1m__gemma__FLIP": {
+      "DeepFM": {
+        "auc_mean": 0.794028,
+        "auc_std": 0.000556,
+        "gauc_mean": 0.744697,
+        "gauc_std": 0.002207,
+        "logloss_mean": 0.547561,
+        "logloss_std": 0.00192,
+        "avg_best_epoch": 4.4
+      },
+      "DCNv2": {
+        "auc_mean": 0.795913,
+        "auc_std": 0.00055,
+        "gauc_mean": 0.748173,
+        "gauc_std": 0.000901,
+        "logloss_mean": 0.545828,
+        "logloss_std": 0.003712,
+        "avg_best_epoch": 5.4
+      },
+      "AutoInt": {
+        "auc_mean": 0.79259,
+        "auc_std": 0.000649,
+        "gauc_mean": 0.744991,
+        "gauc_std": 0.002121,
+        "logloss_mean": 0.55083,
+        "logloss_std": 0.004404,
+        "avg_best_epoch": 4.6
+      },
+      "DIN": {
+        "auc_mean": 0.797562,
+        "auc_std": 0.001106,
+        "gauc_mean": 0.750673,
+        "gauc_std": 0.00162,
+        "logloss_mean": 0.542511,
+        "logloss_std": 0.002769,
+        "avg_best_epoch": 7.4
+      }
+    },
+    "ml1m__official__FLIP": {
+      "DeepFM": {
+        "auc_mean": 0.794668,
+        "auc_std": 0.000222,
+        "gauc_mean": 0.746445,
+        "gauc_std": 0.002433,
+        "logloss_mean": 0.546182,
+        "logloss_std": 0.00183,
+        "avg_best_epoch": 4.4
+      },
+      "DCNv2": {
+        "auc_mean": 0.796414,
+        "auc_std": 0.000192,
+        "gauc_mean": 0.749657,
+        "gauc_std": 0.001763,
+        "logloss_mean": 0.544675,
+        "logloss_std": 0.002452,
+        "avg_best_epoch": 5.6
+      },
+      "AutoInt": {
+        "auc_mean": 0.792759,
+        "auc_std": 0.000804,
+        "gauc_mean": 0.746602,
+        "gauc_std": 0.00297,
+        "logloss_mean": 0.548791,
+        "logloss_std": 0.00403,
+        "avg_best_epoch": 4.6
+      },
+      "DIN": {
+        "auc_mean": 0.797962,
+        "auc_std": 0.001584,
+        "gauc_mean": 0.751572,
+        "gauc_std": 0.001953,
+        "logloss_mean": 0.540549,
+        "logloss_std": 0.003335,
+        "avg_best_epoch": 6.8
+      }
+    }
+  }
+}
